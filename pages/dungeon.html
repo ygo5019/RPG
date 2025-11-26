@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>RPG - Dungeons</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <button class="secondary" onclick="window.location.href='hub.html'">← Voltar</button>
+        <div class="user-info">HP: <span id="combat-player-hp">--</span></div>
+    </header>
+    <div class="container">
+        <!-- Seleção -->
+        <div id="selection-screen" style="width: 100%;">
+            <h1 style="margin-bottom: 20px;">Escolha sua Batalha</h1>
+            <div id="dungeon-list" class="dungeon-grid"></div>
+        </div>
+        <!-- Combate -->
+        <div id="combat-screen" class="combat-screen">
+            <div class="combat-header">
+                <div class="fighter-box">
+                    <div class="fighter-name">VOCÊ</div>
+                    <div class="fighter-hp" id="display-player-hp">--</div>
+                    <div class="progress-track"><div id="bar-player-hp" class="progress-fill"></div></div>
+                </div>
+                <div style="align-self: center; font-weight: bold; color: #666;">VS</div>
+                <div class="fighter-box">
+                    <div class="fighter-name" id="enemy-name">INIMIGO</div>
+                    <div class="fighter-hp" id="display-enemy-hp">--</div>
+                    <div class="progress-track"><div id="bar-enemy-hp" class="progress-fill" style="width:100%;background:#ff4444"></div></div>
+                </div>
+            </div>
+            <div id="combat-log" class="combat-log"><div class="log-entry log-info">Pronto...</div></div>
+            <div class="combat-controls">
+                <button onclick="playerAttack()" id="btn-attack">ATACAR</button>
+                <button class="secondary" onclick="flee()" id="btn-flee">FUGIR</button>
+                <button onclick="finishCombat()" id="btn-return" style="display: none;">VOLTAR</button>
+            </div>
+        </div>
+    </div>
+    <script src="../js/dungeon.js"></script>
+</body>
+</html>

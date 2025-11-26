@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>RPG - Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div style="display: flex; gap: 20px; align-items: center;">
+            <div class="user-info">JOGADOR <strong id="nav-username">---</strong></div>
+            <div class="user-info">OURO <strong id="nav-gold" style="color: #ffd700;">0</strong></div>
+            <div class="user-info"><span id="player-status-text" style="font-size: 13px; font-weight: bold; color: #888;">...</span></div>
+        </div>
+        <button class="secondary" onclick="logout()" style="padding: 8px 16px; font-size: 12px;">SAIR</button>
+    </header>
+
+    <div class="container">
+        <!-- Stats -->
+        <aside class="stats-panel">
+            <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px;">ATRIBUTOS</h2>
+            <div class="bar-container">
+                <div class="bar-label"><span>Vida</span><span id="text-hp">0 / 0</span></div>
+                <div class="progress-track"><div id="bar-hp" class="progress-fill" style="background-color: #ff4444;"></div></div>
+            </div>
+            <div class="bar-container">
+                <div class="bar-label"><span>XP</span><span>Nível <span id="text-level">1</span></span></div>
+                <div class="progress-track"><div id="bar-xp" class="progress-fill xp-fill"></div></div>
+                <div style="text-align: right; font-size: 10px; color: #666; margin-top: 2px;" id="xp-details">0 / 100</div>
+            </div>
+            <div style="margin-top: 30px;">
+                <div class="stat-row"><span>⚔️ Ataque</span><span id="stat-atk" class="stat-value">0</span></div>
+                <div class="stat-row"><span>🛡️ Defesa</span><span id="stat-def" class="stat-value">0</span></div>
+                <div class="stat-row"><span>💨 Esquiva</span><span class="stat-value"><span id="stat-dodge">0</span>%</span></div>
+            </div>
+        </aside>
+
+        <!-- Menu -->
+        <main class="actions-menu">
+            <div class="action-card" onclick="goToDungeon()"><h3>🏰 DUNGEONS</h3><p>Explore e lute</p></div>
+            <div class="action-card" onclick="goToTrain()"><h3>🏋️ TREINO</h3><p>Treine AFK (1.25x Speed Online)</p></div>
+            <div class="action-card" onclick="goToCabare()"><h3>🍷 CABARÉ</h3><p>Cura e Descanso</p></div>
+            <div class="action-card" onclick="toggleInventory()"><h3>🎒 INVENTÁRIO</h3><p>Gerencie itens</p></div>
+        </main>
+    </div>
+
+    <!-- Modal Inventário -->
+    <div id="inventory-modal" class="modal-overlay" onclick="if(event.target === this) toggleInventory()">
+        <div class="modal-box">
+            <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px;">Inventário</h2>
+            <ul id="inventory-list" style="list-style: none; padding: 0;"></ul>
+            <button class="secondary" onclick="toggleInventory()" style="width: 100%; margin-top: 20px;">Fechar</button>
+        </div>
+    </div>
+
+    <script src="../js/game.js"></script>
+</body>
+</html>

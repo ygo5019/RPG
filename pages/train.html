@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>RPG - Treino</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <button class="secondary" onclick="window.location.href='hub.html'">← Voltar</button>
+        <div class="user-info">Status: <span style="color: #4CAF50;">AFK System</span></div>
+    </header>
+    <div class="container" style="display: block; text-align: center;">
+        <h1 style="margin-bottom: 20px;">CAMPO DE TREINO</h1>
+        <p style="margin-bottom: 40px; color: #888;">Treine offline. Se estiver online, treina 25% mais rápido.</p>
+        <div class="actions-menu">
+            <div class="action-card" onclick="startTrain('atk')"><h3>⚔️ FORÇA</h3><p>+1 Ataque</p><div style="margin-top:15px;font-weight:bold;color:#aaa;">⏱️ 20 Min</div></div>
+            <div class="action-card" onclick="startTrain('def')"><h3>🛡️ RESISTÊNCIA</h3><p>+1 Defesa</p><div style="margin-top:15px;font-weight:bold;color:#aaa;">⏱️ 20 Min</div></div>
+            <div class="action-card" onclick="startTrain('dodge')"><h3>💨 AGILIDADE</h3><p>+0.1% Esquiva</p><div style="margin-top:15px;font-weight:bold;color:#aaa;">⏱️ 15 Min</div></div>
+        </div>
+    </div>
+    <script src="../js/train.js"></script>
+</body>
+</html>

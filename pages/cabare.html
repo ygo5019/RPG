@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>RPG - Cabaré</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <button class="secondary" onclick="window.location.href='hub.html'">← Voltar</button>
+        <div class="user-info">Ouro: <span id="display-gold" style="color: #ffd700;">0</span></div>
+    </header>
+    <div class="container" style="display: block; text-align: center;">
+        <h1 style="margin-bottom: 40px;">CABARÉ & ESTALAGEM</h1>
+        <div class="actions-menu" style="max-width: 800px; margin: 0 auto;">
+            <div class="action-card" onclick="healInstant()">
+                <h3>💉 CURA RÁPIDA</h3><p>Pagar Ouro</p>
+                <div style="margin-top:15px;color:#ffd700;font-weight:bold;" id="heal-cost">--</div>
+            </div>
+            <div class="action-card" onclick="restSleep()">
+                <h3>🛏️ DESCANSAR</h3><p>Dormir (Grátis)</p>
+                <div style="margin-top:15px;color:#4CAF50;font-weight:bold;" id="rest-time">--</div>
+            </div>
+        </div>
+    </div>
+    <script src="../js/cabare.js"></script>
+</body>
+</html>
